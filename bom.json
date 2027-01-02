@@ -1,0 +1,41 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-11-18T21:49:56Z",
+    "component": {
+      "type": "application",
+      "name": "wm-dora-ict-register",
+      "version": "1.2.6",
+      "description": "List of ICT third-party service providers and contracts with validated LEI, a CIF marking and a CSV export of the plugin tables. Not the register templates of Implementing Regulation (EU) 2024/2956 and not an xBRL-CSV report.",
+      "supplier": {
+        "name": "Arnold Wender",
+        "url": [
+          "https://arnoldwender.com"
+        ],
+        "contact": [
+          {
+            "name": "Arnold Wender",
+            "email": "mail@arnoldwender.com"
+          }
+        ]
+      },
+      "licenses": [
+        {
+          "license": {
+            "id": "GPL-2.0-or-later"
+          }
+        }
+      ],
+      "purl": "pkg:wordpress/wm-dora-ict-register@1.2.6",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "a1956d028ba2a7597e66b2e65d939517df1aac91962b8b10c4ed6c0edccf88c9"
+        }
+      ]
+    }
+  },
+  "components": []
+}
